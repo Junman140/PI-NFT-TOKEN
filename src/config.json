@@ -1,0 +1,51 @@
+{
+  "network": {
+    "serverUrl": "https://api.testnet.minepi.com",
+    "networkPassphrase": "Pi Testnet"
+  },
+  "asset": {
+    "code": "MEME",
+    "imageUrl": "https://ipfs.io/ipfs/<CID>/image.png",
+    "imageCid": "<CID>",
+    "homeDomain": "example.com"
+  },
+  "accounts": {
+    "issuer": {
+      "name": "Issuer",
+      "publicKey":"GDDVIDIDOAAF77FK4GSF3Y3AGPXKABE5XBUZOOCWT6ZOMGQIRIBC47HY",
+      "secret":"SBQAUR7XAWGX2OAHCCEPFXIT5AN53I2SIJ2Q7KBU6LMVXR2SHYVF5FBP"
+    },
+    "distributor": {
+      "name": "Distributor",
+      "publicKey": "GB......",
+      "secret": "SC....."
+    },
+    "buyer": {
+      "name": "Buyer",
+      "publicKey": "GA.....",
+      "secret": "SA....."
+    }
+  },
+  "issuance": {
+    "initialAmount": "100000"
+  },
+  "trading": {
+    "distributorTrustLimit": "10000000",
+    "buyerTrustLimit": "500",
+    "sellAmount": "1000",
+    "sellPrice": "1.00000000",
+    "purchaseAmount": "1",
+    "purchasePrice": "1"
+  },
+  "security": {
+    "lockSettings": {
+      "masterWeight": 1,
+      "lowThreshold": 0,
+      "medThreshold": 0,
+      "highThreshold": 0
+    }
+  },
+  "transactions": {
+    "timeout": 30
+  }
+}

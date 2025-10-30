@@ -1,0 +1,28 @@
+{
+  "name": "stellar-nft",
+  "version": "0.3.0",
+  "description": "",
+  "main": "lib/index.js",
+  "dependencies": {
+    "axios": "^0.18.0",
+    "bs58": "^4.0.1",
+    "isomorphic-fetch": "^2.2.1",
+    "json-stringify-safe": "^5.0.1",
+    "stellar-sdk": "^0.15.0",
+    "toml-j0.4": "^1.1.1",
+    "with-query": "^1.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.24",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.json",
+    "create-nft": "node lib/createNFT.js",
+    "set-metadata": "node lib/setMetadata.js",
+    "prepublish": "npm run build"
+  },
+  "author": "Johan Stén <johan@futuretense.io>",
+  "license": "MIT"
+}
